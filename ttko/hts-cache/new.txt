@@ -1,0 +1,8 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+12:26:28	1238/1238	---M--	404	error ('Not%20Found')	text/html	date:Fri,%2013%20Mar%202026%2010:26:27%20GMT	https://tikpremiu.com/robots.txt		(from )
+12:26:29	95135/95135	---MCZ	200	added ('OK')	text/html	date:Fri,%2013%20Mar%202026%2010:26:28%20GMT	https://tikpremiu.com/	C:/Users/Admin/Desktop/ttko/tikpremiu.com/index.html	(from )
+12:26:29	70984/70984	---M-Z	200	added ('OK')	text/css	date:Tue,%2024%20Feb%202026%2020:00:32%20GMT	https://tikpremiu.com/assets/css/style.css	C:/Users/Admin/Desktop/ttko/tikpremiu.com/assets/css/style.css	(from https://tikpremiu.com/)
+12:26:30	43441/43441	---M-Z	200	added ('OK')	application/javascript	etag:W/%22a9b1-mnqyfdTLGx2R6R4BRLl2MTgRLBA%22	https://cdn.jsdelivr.net/npm/alpinejs@3.13.3/dist/cdn.min.js	C:/Users/Admin/Desktop/ttko/cdn.jsdelivr.net/npm/alpinejs@3.13.3/dist/cdn.min.js	(from https://tikpremiu.com/)
+12:26:30	2447/2447	---M-Z	200	added ('OK')	application/javascript	date:Tue,%2024%20Feb%202026%2020:00:32%20GMT	https://tikpremiu.com/assets/js/app.js	C:/Users/Admin/Desktop/ttko/tikpremiu.com/assets/js/app.js	(from https://tikpremiu.com/)
+12:26:31	25622/25622	---M--	200	added ('OK')	image/webp	date:Tue,%2024%20Feb%202026%2020:00:32%20GMT	https://tikpremiu.com/assets/img/logo.webp	C:/Users/Admin/Desktop/ttko/tikpremiu.com/assets/img/logo.webp	(from https://tikpremiu.com/)
+12:26:31	17235/17235	---M--	200	added ('OK')	image/jpeg	date:Tue,%2024%20Feb%202026%2020:00:32%20GMT	https://tikpremiu.com/assets/img/bento-img-1.jpg	C:/Users/Admin/Desktop/ttko/tikpremiu.com/assets/img/bento-img-1.jpg	(from https://tikpremiu.com/)
